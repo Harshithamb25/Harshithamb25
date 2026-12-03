@@ -68,10 +68,11 @@ I enjoy turning complex ideas into practical solutions, experimenting with emerg
 ---
 
 ## 🧰 Tech Stack & Tools
-
 ### 💻 Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css](https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css" />
+</p>
 
 ### 🤖 AI / ML & Data Science
 

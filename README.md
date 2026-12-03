@@ -1,194 +1,366 @@
-<!-- Animated Header -->
+ <!-- ================= PROFILE HEADER ================= -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Harshitha%20MB&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20Python%20Developer&descAlignY=58&descSize=17" width="100%" />
-</div>
 
-<div align="center">
-  <a href="https://github.com/Harshithamb25">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+LLMs+%26+Agentic+AI;Turning+Ideas+Into+Working+Solutions;Learning%2C+Building%2C+and+Innovating" alt="Typing SVG" />
-  </a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101828,50:172D46,100:164E63&height=190&section=header&text=HARSHITHA%20MB&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=AI%2FML%20ENGINEER%20%7C%20PYTHON%20DEVELOPER&descSize=16&descAlignY=68&descColor=67E8F9" width="100%" alt="Harshitha MB"/>
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=Harshithamb25&label=PROFILE+VIEWS&color=203A43&style=flat-square" />
-    <img src="https://img.shields.io/github/followers/Harshithamb25?label=Followers&style=flat-square&color=203A43" />
-  </p>
+<br/>
+
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=Building+Practical+AI+Applications;Exploring+LLMs%2C+RAG+%26+Agentic+AI;Interested+in+AI+Safety+%26+Evaluation;Turning+Ideas+Into+Working+Solutions" alt="Developer tagline"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Harshithamb25">
+<img src="https://img.shields.io/badge/GitHub-Harshithamb25-172D46?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=Harshithamb25&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/Harshithamb25?style=for-the-badge&color=164E63&label=FOLLOWERS"/>
+
 </div>
 
 ---
 
----
+<!-- ================= CAREER SNAPSHOT ================= -->
 
 ## 👩‍💻 About Me
 
-```python
-class Developer:
+<table>
+<tr>
+<td width="65%" valign="top">
 
-    def __init__(self):
-        self.name = "Harshitha MB"
-        self.education = "B.E. CSE (AI & ML)"
-        self.college = "KIT, Coimbatore"
-        self.graduation = 2028
-        self.cgpa = 8.87
+### Hello! I'm Harshitha 👋
 
-        self.languages = [
-            "Python", "Java", "C++",
-            "JavaScript", "TypeScript", "SQL"
-        ]
+I'm a B.E. Computer Science student specializing in **Artificial Intelligence and Machine Learning** at KIT, Coimbatore.
 
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Large Language Models",
-            "RAG & Agentic AI",
-            "AI Safety & Evaluation"
-        ]
+I enjoy building practical AI-driven applications, experimenting with Large Language Models, and developing software that connects intelligent systems with real-world problems.
 
-        self.current_focus = [
-            "Building practical AI applications",
-            "Strengthening DSA & problem solving",
-            "Exploring intelligent agent systems"
-        ]
+My interests span AI/ML engineering, RAG systems, LLM evaluation, agentic AI, and backend development.
 
-        self.experience = "AI Guide & Prompt Safety Lead Intern"
-        self.coding_problems_solved = "650+"
+- 🎓 **Education:** B.E. CSE (AI & ML), 2024–2028
+- 📍 **Location:** Coimbatore, India
+- 📊 **CGPA:** 8.87 / 10
+- 💻 **Coding:** 650+ problems solved
+- 🎯 **Career Interests:** AI/ML Engineer | Python Developer
 
-    def say_hi(self):
-        return "Let's build something meaningful! 🚀"
+</td>
+<td width="35%" valign="top">
 
+### Quick Highlights
 
-me = Developer()
-print(me.say_hi())
-```
+<div align="center">
 
-I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning, passionate about developing intelligent applications and exploring the intersection of AI research and software engineering.
+<img src="https://img.shields.io/badge/650%2B-DSA%20Problems-0891B2?style=for-the-badge"/>
 
-I enjoy turning complex ideas into practical solutions, experimenting with emerging technologies, and continuously improving my problem-solving skills.
+<br/><br/>
 
----
+<img src="https://img.shields.io/badge/4%20Star-CodeChef-F59E0B?style=for-the-badge"/>
 
-## 🧰 Tech Stack & Tools
-### 💻 Programming Languages
+<br/><br/>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css" />
-</p>
+<img src="https://img.shields.io/badge/2nd%20Place-CodeWar-16A34A?style=for-the-badge"/>
 
-### 🤖 AI / ML & Data Science
+<br/><br/>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch](https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch)" />   \<img src="[https://img.shields.io/badge/RAG-203A43?style=for-the-badge](https://img.shields.io/badge/RAG-203A43?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/LLMs-203A43?style=for-the-badge](https://img.shields.io/badge/LLMs-203A43?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Agentic_AI-203A43?style=for-the-badge](https://img.shields.io/badge/Agentic_AI-203A43?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Prompt_Engineering-203A43?style=for-the-badge](https://img.shields.io/badge/Prompt_Engineering-203A43?style=for-the-badge)" /> \</p>
+<img src="https://img.shields.io/badge/8.87-CGPA-164E63?style=for-the-badge"/>
 
-### ⚙️ Frameworks & Libraries
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,fastapi,express,tailwind,pandas,numpy](https://skillicons.dev/icons?i=react,nextjs,fastapi,express,tailwind,pandas,numpy)" /> \</p>
-
-### 🗄️ Databases & Cloud
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,supabase,aws](https://skillicons.dev/icons?i=mysql,mongodb,supabase,aws)" />   \<img src="[https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)" /> \</p>
-
-### 🔧 Developer Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,linux,docker](https://skillicons.dev/icons?i=git,github,vscode,vercel,linux,docker)" />
-\</p>
+</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🚀 Featured Projects
+## 🌏 Industry Experience
 
-\<table> \<tr> \<td width="50%"> \<h3>🔬 ResearchLens\</h3> \<p>RAG-based research analysis and document intelligence, designed to help users explore research papers and extract evidence-backed insights.\</p> \<p>\<b>Focus:\</b> RAG · NLP · Document Intelligence\</p> \</td> \<td width="50%"> \<h3>🧠 AI Sycophancy Detection\</h3> \<p>An AI evaluation tool designed to identify excessive agreement, validation of incorrect claims, and sycophantic patterns in LLM responses.\</p> \<p>\<b>Focus:\</b> AI Safety · LLM Evaluation · NLP\</p> \<a href="[https://github.com/Harshithamb25/ai-sycophancy-detection-system](https://github.com/Harshithamb25/ai-sycophancy-detection-system)">View Repository →\</a> \</td> \</tr> \<tr> \<td width="50%"> \<h3>🛡️ ML-Based Ransomware Detection\</h3> \<p>A Random Forest-based detection system that monitors file activity and identifies suspicious behavioral patterns associated with ransomware.\</p> \<p>\<b>Focus:\</b> Python · Random Forest · Cybersecurity\</p> \<a href="[https://github.com/Harshithamb25/Ransomware-Detection-System-Using-Machine-Learning](https://github.com/Harshithamb25/Ransomware-Detection-System-Using-Machine-Learning)">View Repository →\</a> \</td> \<td width="50%"> \<h3>📊 AURA\</h3> \<p>An explainable academic intelligence platform featuring multi-factor risk detection, attendance analytics, what-if simulations, and intervention workflows.\</p> \<p>\<b>Focus:\</b> AI Integration · Analytics · Full Stack\</p> \<a href="[https://github.com/Harshithamb25/Aura---AI-Powered-Academic-Understanding-Risk-Analytics](https://github.com/Harshithamb25/Aura---AI-Powered-Academic-Understanding-Risk-Analytics)">View Repository →\</a> \</td> \</tr> \<tr> \<td width="50%"> \<h3>🔎 VerityLens\</h3> \<p>An evidence-aware document intelligence and research workspace being developed for source-grounded document analysis and cross-paper comparisons.\</p> \<p>\<b>Focus:\</b> FastAPI · Next.js · Supabase · RAG\</p> \<a href="[https://github.com/Harshithamb25/VerityLens](https://github.com/Harshithamb25/VerityLens)">View Repository →\</a> \</td> \<td width="50%"> \<h3>⚡ AI Cyber Defense\</h3> \<p>A cyber-defense buildathon project focused on intelligent security analysis and risk-based threat classification.\</p> \<p>\<b>Focus:\</b> AI · Cybersecurity · Risk Analysis\</p> \<a href="[https://github.com/Harshithamb25/ai-cyber-defense](https://github.com/Harshithamb25/ai-cyber-defense)">View Repository →\</a> \</td> \</tr> \</table>
+<table>
+<tr>
+<td width="100%">
 
----
+### AI Guide & Prompt Safety Lead Intern
 
-## 📈 GitHub Analytics
+**Ontos Pte Ltd | Singapore**
 
-\<div align="center">
+`June – July 2026`
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Harshithamb25&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Harshithamb25\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+- Worked on LLM safety and prompt engineering.
+- Contributed to prompt safety and AI response evaluation workflows.
+- Explored techniques for improving the reliability and behavior of AI-powered systems.
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Harshithamb25&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshithamb25\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+**Focus Areas:** LLM Safety · Prompt Engineering · AI Evaluation
 
-\<br/>
-
-\<img width="65%" src="[https://streak-stats.demolab.com?user=Harshithamb25&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Harshithamb25\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
-
-### 🏆 GitHub Trophies
-
-\<div align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=Harshithamb25&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Harshithamb25\&theme=tokyonight\&no-frame=true\&no-bg=true\&row=1\&column=6)" width="100%" /> \</div>
-
-### 📊 Contribution Graph
-
-\<div align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Harshithamb25&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Harshithamb25\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" /> \</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🥇 Achievements & Certifications
+## 🛠️ Technical Skills
 
-- 💻 Solved 650+ coding problems across programming platforms.
-- ⭐ CodeChef 4-Star Programmer.
-- 🏆 Secured 2nd Place in CodeWar.
-- 🌐 AI Guide & Prompt Safety Lead Intern at Ontos Pte Ltd, Singapore.
-- ☁️ AWS Certified Cloud Practitioner.
-- 🧠 NVIDIA Deep Learning Certification.
-- 🌍 Represented college in an international Dubai Immersion Program.
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css&theme=dark" alt="Programming languages"/>
+
+<br/><br/>
+
+### AI, Machine Learning & Data Science
+
+<img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-164E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM%20Evaluation-164E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agentic%20AI-164E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-164E63?style=for-the-badge"/>
+
+<br/><br/>
+
+### Frameworks & Development
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,express,tailwind&theme=dark" alt="Frameworks"/>
+
+<br/><br/>
+
+### Databases, Cloud & APIs
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,aws&theme=dark" alt="Databases and cloud"/>
+<img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+
+<br/><br/>
+
+### Developer Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Developer tools"/>
+
+</div>
 
 ---
 
-## 🎯 Current Focus
+## 🚀 Selected Projects
 
-```javascript
-const currently = {
-    building: [
-        "Evidence-aware AI systems",
-        "RAG-based applications",
-        "Intelligent AI agents"
-    ],
+*Building intelligent applications across AI, machine learning, research analysis, and cybersecurity.*
 
-    learning: [
-        "Advanced DSA",
-        "LLM evaluation and safety",
-        "Machine Learning engineering",
-        "System design and core CS"
-    ],
+<table>
+<tr>
+<td width="50%" valign="top">
 
-    exploring: [
-        "Multi-agent architectures",
-        "AI research and experimentation",
-        "Production-ready AI applications"
-    ],
+### 🔬 ResearchLens
 
-    goal: "Build AI solutions that solve real-world problems."
-};
-```
+**RAG-Based Research Analysis**
+
+A research-focused document intelligence project designed to help users explore research papers and obtain evidence-backed insights.
+
+**Core Areas**
+- Retrieval-Augmented Generation
+- Document Intelligence
+- Research Analysis
+
+<a href="https://github.com/Harshithamb25/ResearchLens"><b>Explore Repository →</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 AI Sycophancy Detection
+
+**LLM Safety & Evaluation**
+
+An AI evaluation tool designed to identify excessive agreement, validation of incorrect claims, and sycophantic patterns in LLM responses.
+
+**Core Areas**
+- LLM Evaluation
+- AI Safety
+- Interpretable Detection Signals
+
+<a href="https://github.com/Harshithamb25/ai-sycophancy-detection-system"><b>Explore Repository →</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ ML-Based Ransomware Detection
+
+**Machine Learning & Cybersecurity**
+
+A Random Forest-based educational system that analyzes simulated file activity to identify suspicious behavioral patterns associated with ransomware.
+
+**Core Areas**
+- Random Forest
+- Feature Engineering
+- File Activity Monitoring
+
+<a href="https://github.com/Harshithamb25/Ransomware-Detection-System-Using-Machine-Learning"><b>Explore Repository →</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 AURA
+
+**Academic Risk Analytics**
+
+An explainable academic intelligence platform featuring multi-factor risk scoring, attendance analytics, what-if simulations, and intervention workflows.
+
+**Core Areas**
+- Explainable Analytics
+- Risk Scoring
+- AI Integration
+
+<a href="https://github.com/Harshithamb25/Aura---AI-Powered-Academic-Understanding-Risk-Analytics"><b>Explore Repository →</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔎 VerityLens
+
+**Evidence-Aware Document Intelligence**
+
+A research workspace under development, planned around source-grounded document analysis and cross-paper comparisons.
+
+**Core Areas**
+- RAG
+- FastAPI
+- Next.js
+- Supabase
+
+<a href="https://github.com/Harshithamb25/VerityLens"><b>Explore Repository →</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ AI Cyber Defense
+
+**AI & Cybersecurity**
+
+A cybersecurity buildathon project focused on intelligent security analysis and risk-based threat classification.
+
+**Core Areas**
+- AI-Based Security Analysis
+- Threat Classification
+- Risk Assessment
+
+<a href="https://github.com/Harshithamb25/ai-cyber-defense"><b>Explore Repository →</b></a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🤝 Let's Connect!
+## 🏆 Achievements & Certifications
 
-\<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<a href="[https://github.com/Harshithamb25](https://github.com/Harshithamb25)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+### Competitive Programming
 
-\<a href="https://www.linkedin.com/in/harshitha-mb25/">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
+- ⭐ **CodeChef:** 4-Star
+- 💻 **DSA:** 650+ problems solved
+- 🥈 **CodeWar:** 2nd Place
 
-\<a href="mailto\:harshithamb25@gmail.com">
-&#x20; \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
+</td>
+<td width="50%" valign="top">
 
-\</div>
+### Certifications
 
-\<div align="center">
+- ☁️ AWS Cloud Practitioner
+- 🧠 NVIDIA Deep Learning
 
-### 💡 "Building intelligent systems, one idea at a time."
+</td>
+</tr>
+</table>
 
-⭐ Thanks for visiting my profile! Let's connect, collaborate, and create something impactful.
+### 🌍 Additional Exposure
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" width="100%" />
+- Represented college in the Dubai Immersion Program.
+- Gained international industry exposure through an internship at Ontos Pte Ltd, Singapore.
 
-\</div>
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harshithamb25&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshithamb25&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Harshithamb25&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
+
+---
+
+## 🎯 What I'm Focusing On
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🤖 AI Engineering
+
+- RAG Applications
+- LLM Safety & Evaluation
+- Agentic AI
+- Machine Learning
+
+</td>
+<td width="33%" valign="top">
+
+### 💻 Problem Solving
+
+- Advanced DSA
+- Algorithms
+- Core Computer Science
+- Interview Preparation
+
+</td>
+<td width="33%" valign="top">
+
+### 🚀 Building
+
+- Practical AI Products
+- Intelligent Systems
+- Backend Engineering
+- Research-Driven Projects
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Harshithamb25">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:harshithamb25@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### 💡 Building intelligent solutions. Learning continuously. Creating impact.
+
+*Thanks for visiting my profile!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:172D46,100:164E63&height=100&section=footer" width="100%" alt="Footer"/>
+
+</div>

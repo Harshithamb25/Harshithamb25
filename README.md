@@ -1,16 +1,21 @@
-&#x20;\<!-- Animated Header -->
+<!-- Animated Header -->
 
-\<div align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Harshitha%20MB&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20Python%20Developer&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=200\&section=header\&text=Harshitha%20MB\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=AI%2FML%20Developer%20%7C%20Python%20Developer\&descAlignY=58\&descSize=17)" width="100%" />
-\</div>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Harshitha%20MB&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20Python%20Developer&descAlignY=58&descSize=17" width="100%" />
+</div>
 
-\<div align="center">
+<div align="center">
+  <a href="https://github.com/Harshithamb25">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+LLMs+%26+Agentic+AI;Turning+Ideas+Into+Working+Solutions;Learning%2C+Building%2C+and+Innovating" alt="Typing SVG" />
+  </a>
 
-&#x20; \<a href="[https://github.com/Harshithamb25](https://github.com/Harshithamb25)">     \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+LLMs+%26+Agentic+AI;Turning+Ideas+Into+Working+Solutions;Learning%2C+Building%2C+and+Innovating](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Intelligent+Systems;Exploring+LLMs+%26+Agentic+AI;Turning+Ideas+Into+Working+Solutions;Learning%2C+Building%2C+and+Innovating)" alt="Typing SVG" />   \</a>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=Harshithamb25&label=PROFILE+VIEWS&color=203A43&style=flat-square" />
+    <img src="https://img.shields.io/github/followers/Harshithamb25?label=Followers&style=flat-square&color=203A43" />
+  </p>
+</div>
 
-&#x20; \<p>     \<img src="[https://komarev.com/ghpvc/?username=Harshithamb25&label=PROFILE+VIEWS&color=203A43&style=flat-square](https://komarev.com/ghpvc/?username=Harshithamb25\&label=PROFILE+VIEWS\&color=203A43\&style=flat-square)" />     \<img src="[https://img.shields.io/github/followers/Harshithamb25?label=Followers&style=flat-square&color=203A43](https://img.shields.io/github/followers/Harshithamb25?label=Followers\&style=flat-square\&color=203A43)" />   \</p>
-
-\</div>
+---
 
 ---
 
